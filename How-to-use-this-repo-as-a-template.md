@@ -11,7 +11,7 @@ Drawbacks:
 * It can be annoying to be asked every time if you want to contribute to the base repository
 
 ## 2. [Import the repo](https://docs.github.com/en/github/importing-your-projects-to-github/importing-a-repository-with-github-importer)
-This allows you also to update the repo:
+This also allows you to update the repo:
 * https://github.com/litetex/pull-detached-remote
 
 Drawbacks:
